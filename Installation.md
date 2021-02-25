@@ -1,6 +1,6 @@
 # Installation
 
-A complete web based installation requires the installation of three components.  While this may seem excessively complete, the go programming language makes it very easy.  But before you con install iGenDec you must have the go language installed with at least version 1.11.  To determine what version you have or if go is not installed enter:
+A complete web based installation requires the installation of three components.  While this may seem excessively complex, the go programming language makes it very easy.  But before you con install iGenDec you must have the go language installed with at least version 1.11.  To determine what version you have or if go is not installed enter:
 ```
 go version
 ```
