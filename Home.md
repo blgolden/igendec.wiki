@@ -1,9 +1,22 @@
+
+
+
+
+
+This page is under construction
+
 # iGenDec
 
 iGenDec is web based software that calculates the marginal economic values (MEV) of a selection index suitable for making breeding stock purchase decisions in North American commercial beef cattle production systems. It uses a simulation model to estimate the second derivatives of the profit function (MEV) for a specific production situation. The user, supported by a trained facilitator, provides parameters that reflect a commercial cattle operation. iGenDec then provides a selection index that can be used to value alternative bull, semen, heifer or embryo purchases.
 
 A complete web based installation of iGenDec requires three separate components - the web interface in https://github.com/blgolden/igendec repository, and the model and starter programs in the https://github.com/blgolden/iGenDecModel repository.
 
-# Installation
+## Installation
 
-Go here for [installation instructions](Installation).
+iGenDec is entirely written in the [Go programming language](https://golang.org/). Installation instructions for iGenDec [can be found here](Installation). The iGenDec system has been tested only on Linux, but should work on OS X or Windows.
+
+## Using the web interface
+bla bla bla...
+
+## Command line iGenDec
+The original intent of iGenDec was to provide a web interface to trained facilitators for the construction of selection indexes for beef cattle.  Because the construction of selection indexes is a complex topic, it is not reasonable to expect a sensible selection index would result from a user who lacks training in the art.  However, the web interface makes only some tunable parameters for the underlying simulation model available for the user to make changes. More experienced users may want to run iGenDec from the command line in a terminal emulator. Instructions for running iGenDec from the command line [can be found here](Running_from_command_line).
