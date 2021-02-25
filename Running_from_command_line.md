@@ -1,1 +1,5 @@
 # iGenDec from the command line
+Running iGenDec from the command line should only be performed by trained specialists in animal breeding or advanced students under close supervision.  In experienced users would likely create indexes that are not [economically optimal](http://guidelines.beefimprovement.org/index.php/Selection_Index).  However,an animal breeder that understands the mathematics of selection index theory and is experienced with the condisions found on North American beef cattle commercial operations may find it useful to run iGenDec from the command line in a terminal emulator (e.g., xterm in Linux).  This section and its links describe how to access the command line capabilities of iGenDec and the [tunable parameters in the hjson files](Parameters).  Before proceeding you should perform **all** the steps in the [installation instructions](Installation). 
+
+## Organization
+There are two separate programs used to generate the marginal economic values
