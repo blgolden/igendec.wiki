@@ -8,4 +8,4 @@ In this folder is a small bash script called `runner` that can be used to start 
 ```
 go run web.go -p 3000 -a localhost -u $HOME/tmp/igendecDB 2>&1 | tee log.$L
 ```
-This will start a locally running instance of igendec that can be accessed by pointing your web browser to `localhost:3000`.  It will create the user space in the path specified by the -u argument.  This also provides output of actions to the screen and echoed to number log files with the prefix of 'log.'
+This will start a locally running instance of iGenDec that can be accessed by pointing your web browser to `localhost:3000`.  It will create the user space in the path specified by the -u argument.  This also provides output of actions to the screen and echoed to number log files with the prefix of 'log.'
