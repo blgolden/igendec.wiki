@@ -73,7 +73,7 @@ Then move the executable image to a place in your $PATH, preferably the same loc
 mv starter ~/bin
 ```
 
-##Web interface 
+## Web interface 
 Running iGenDec from the command line provides access to many more parameters then the web interface.  However, the web interface is very easy to use.  Only experts in animal breeding should consider running iGenDec from the command line.  To install the web interface change to your $GOPATH,
 ```
 cd $GOPATH
@@ -82,5 +82,5 @@ Then clone the repository,
 ```
 git clone https://github.com/blgolden/igendec.git
 ```
-Once cloned, it is ready to run. [Go here for instructions for running the web interface](iGenDec_web_interface)
+Once cloned, it is ready to run. [Go here for instructions for running the web interface](iGenDec_web_interface).  Experts in the art may want to access more complete technical features of iGenDec by [running it from the command line](Running_from_command_line).
 
