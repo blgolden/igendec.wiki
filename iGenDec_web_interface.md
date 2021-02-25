@@ -4,7 +4,7 @@ Once the [full installation of all three iGenDec components](Installation) is co
 cd $GOPATH/igendec
 ```
 
-in this folder is a small bash script that can be used to start the web interface.  It issues the following command,
+In this folder is a small bash script that can be used to start the web interface.  It issues the following command,
 ```
 go run web.go -p 3000 -a localhost -u $HOME/tmp/igendecDB 2>&1 | tee log.$L
 ```
