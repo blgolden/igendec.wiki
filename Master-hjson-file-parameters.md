@@ -83,7 +83,7 @@ List of the genetic components.  Must be in the same order as the `genetic varia
 </pre>
 
 ## Genetic and residual variances
-The genetic and residual (co)variance matrices in the order of `Traits:` keys.
+The genetic and residual (co)variance matrices in the order of `Traits:` keys.  These do need to be positive definite.
 <pre>
 	// genetic Covariance matrix in order of Components:
 	// Stay is on the years scale taken from .1 h^2
