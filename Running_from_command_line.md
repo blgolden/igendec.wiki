@@ -22,7 +22,7 @@ The command line iGenDec model accepts the following parameters:
 * -bump [string,string,float]
 
 #### genParm
-Points to the [[Master_hjson_file_parameters | hjson file that contains the configuration parameters]] for the run. 
+Points to the [hjson file that contains the configuration parameters](Master-hjson-file-parameters) for the run. 
 
 #### outputMode
 Controls how the output from an execution is displayed.  For debugging and testing the default 'verbose' mode provides human-readable real time output. 
