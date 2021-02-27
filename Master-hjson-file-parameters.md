@@ -1,4 +1,4 @@
-This article describes the parameters in the file passed to the iGenDec model with the `-genParm=(filename.hjson)` argument.  The order of these parameters in the file is not critical.  They can appear in any order within the hjson file.
+This article describes the parameters in the file passed to the iGenDec model with the `-genParm=(filename.hjson)` argument.  The order of these parameters in the file is not critical.  They can appear in any order within the hjson file. An example of this file can be found in the location where the igendec program was installed - e.g. `less ~/go/igendec/defaultMaster.hjson`.
 
 ## burnin
 Number years to burn in the simulation before running the simulation for `planningHorizon:` number of years.  This should be done for a sufficient number of years to let the cow age distribution stabilize.  Expressions of virtually all traits are impacted by the cow age distribution.  
