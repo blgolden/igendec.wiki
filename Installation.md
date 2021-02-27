@@ -82,5 +82,5 @@ Then clone the repository,
 ```
 git clone https://github.com/blgolden/igendec.git
 ```
-Once cloned, it is ready to run. [Go here for instructions for running the web interface](iGenDec_web_interface).  Experts in the art may want to access more complete technical features of iGenDec by [running it from the command line](Running_from_command_line).
+Once cloned, it is ready to run. [Go here for instructions for running the web interface](iGenDec_web_interface).  Experts in the art may want to access more complete technical features of iGenDec by [running it from the command line](Running-from-command-line).
 
