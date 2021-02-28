@@ -1,0 +1,1 @@
+Parameters for an economic index are configured in a separate hjson file from the parameters found in the [master hjson parameter file](Master-hjson-file-parameters).  This is because each type of index has parameters that are unique to that index, whereas the master parameters are used in every index.
