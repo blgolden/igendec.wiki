@@ -1,5 +1,37 @@
 This article describes the parameters in the file passed to the iGenDec model with the `-genParm=(filename.hjson)` argument.  The order of these parameters in the file is not critical.  They can appear in any order within the hjson file. An example of this file can be found in the location where the igendec program was [installed](Installation) - e.g. `less ~/go/igendec/defaultMaster.hjson`.
 
+<!--ToC-->
+* [burnin](#burnin)
+* [planningHorizon](#planninghorizon)
+* [Traits](#traits)
+* [Components](#components)
+* [Genetic and residual variances](#genetic-and-residual-variances)
+* [BreedEffects](#breedeffects)
+* [Heterosis](#heterosis)
+  * [HeterosisCodes:](#heterosiscodes)
+* [HeterosisValues](#heterosisvalues)
+* [Breed by sex by AOD by trait values](#breed-by-sex-by-aod-by-trait-values)
+* [ageDist](#agedist)
+* [Warming-up the simulation](#warming-up-the-simulation)
+* [nFoundationBulls](#nfoundationbulls)
+* [meritFoundationBulls](#meritfoundationbulls)
+* [Age effects](#age-effects)
+* [herds](#herds)
+* [AUMs](#aums)
+* [CowHerdBreedComposition](#cowherdbreedcomposition)
+* [BullBatteryBreedComposition](#bullbatterybreedcomposition)
+* [Debug Files](#debug-files)
+  * [cowAgeFileName](#cowagefilename)
+* [recordsdump](#recordsdump)
+* [breedingrecordsdump](#breedingrecordsdump)
+* [phenotypeFile](#phenotypefile)
+* [stayPhenotypeFile](#stayphenotypefile)
+* [HPPhenotypeFile](#hpphenotypefile)
+* [CDPhenotypeFile](#cdphenotypefile)
+* [CarcassPhenotypeFile](#carcassphenotypefile)
+ 
+<!--/ToC-->
+
 ## burnin
 Number years to burn in the simulation before running the simulation for `planningHorizon:` number of years.  This should be done for a sufficient number of years to let the cow age distribution stabilize.  Expressions of virtually all traits are impacted by the cow age distribution.  
 <pre>
