@@ -17,5 +17,78 @@ The `indexTerminal:(boolean)` key:value pair specifies if the index is a "termin
 ```terminalIndex:true```
 then all calves are sold, no heifer calves are retained to replace cull cows.  Also, no burn in of the simulation is performed so the distribution of cow ages is controlled entirely by the `ageDist:[list]` key in the [master hjson file](Master-hjson-file-parameters#ageDist)
 
+## Index components
+The genetic components of a selection is are specified by the `indexComponents:[(list)]` key.  An example index for calves sold at weaning and replacement heifers are retained is,
 
+```        // Traits in the index
+        indexComponents: [
+                WW, D
+                WW, M
+                MW, D
+                STAY, D
+                CD, D
+                CD, M
+                HP, D
+        ]
+```
+The list of values is the trait and genetic component of that trait where "D" indicates it is the additive direct genetic component and "M" indicates it is the maternal component of that trait.  Please one trait component per line with the D or M separated from the trait designation by a comma.  The trait designation key values' definitions can be found [in the this table](Master-hjson-file-parameters#Traits).   They are case sensitive.
+
+It is important that care is taken in what components are included in order to develop an economically optimal selection index. Include only components for which an EPD is available in the data to which the index is to be applied.
+
+## Sale prices
+Cattle are generally priced at different values depending on their weight and potentially their sex.  Different weight, sex, and age at sale prices are specified using the `traitSexPricePerCwt:[(list)]` key.  Each row of the list designates a particular sale endpoint, sex, weight range and prices separated by a comma. An example for calves sold at weaning ("WW") would be,
+
+```
+        // Prices of sales
+        traitSexPricePerCwt: [
+WW,S,0,400,185
+WW,S,400,500,185
+WW,S,500,600,188
+WW,S,600,700,168
+WW,S,700,800,160
+WW,S,800,9999,160
+WW,F,0,400,178
+WW,F,400,500,178
+WW,F,500,600,165
+WW,F,600,700,135
+WW,F,700,9999,135
+MW,C,0,9999,60
+        ]
+```
+The first line after the "[" indicates a weaning sale endpoint ("WW") for a steer calf ("S"), between 0 and 400 lbs is valued at $185.00/cwt (hundred weight). 
+
+The three possible sex codes are S for steer, F for heifer, and C for cow.  This table show the valid values for type of product designated in the first field,
+
+| Value | Description of product sold |
+| --- | --- |
+| WW | Weaned calf |
+| BG | Sold after being back grounded |
+| FC | Sold after being fed in a feedlot, ready for harvest |
+| SC | Sold as a carcass |
+| MW | Cull cow |
+
+For SC this would be the base price by carcass weight, including any over or under weight discounts.  Additional premiums or discounts are specified with the `gridPremiums:` key.
+
+## Priced on a grid
+For cattle sold as carcass, the SC values for sale price designation, pricing grid premiums and discounts can be applied using the `gridPremiums:[(list)]` key. For example,
+
+```        
+        // Grid premiums and discounts
+        // Quality grades down, yield grades 1-5 across
+        gridPremiums: [
+           Prime,8.00,7.00,6.00,-9.00,-14.00
+           Program,3.00,2.00,1.00,0.0,0.0
+           Choice,2.00,1.00,0.00,-15.00,-20.00
+           Select,-7.00,-8.00,-9.00,-24.00,-29.00
+           Standard,-16.00,-17.00,-18.00,-33.00,-38.00
+        ]
+```
+The first field in each row is the quality grade and the next five fields are the premiums and discounts corresponding to the yield grades 1 thru 5.  
+
+The optional "Program" key in the first field indicates a premium for any cattle qualified for a special program such as CHB or CAB, etc.  The model assumes that to qualify the carcass must be choice or prime and yield grade three or lower.  
+
+## Proportion of calves in a special program
+The `proportionInProgram:(value)` key:value pair specifies what proportion of the operation's calves typically (historically) qualify for a special program (e.g., CHB, CAB, etc.).  This value ranges from 0 to 1.  If no program is considered in the pricing set this value to zero.
+
+LEFT OFF HERE...
 
