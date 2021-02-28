@@ -107,7 +107,7 @@ The `proportionInProgram:(value)` key:value pair specifies what proportion of th
 The `feedlotFeedCost:(value)` key:value pair specifies the average cost of feed in $ per pound of dry matter.  This key is used only in indexes where the `saleEndpoint:` key is `slaughtercattle` or `fatcattle`.  For those two types of indexes it must be specified.
 
 ## Number of days backgrounded
-The `backgroundDays:(value)` key:value specifies the number of days the calves will be backgrounded.  This key:value pair must be specified for indexes where the `saleEndpoint:` key is `backgroundedcattle`, `slaughtercattle` or `fatcattle`.  It can be set to 0 for `slaughtercattle and `fatcattle`
+The `backgroundDays:(value)` key:value specifies the number of days the calves will be backgrounded.  This key:value pair must be specified for indexes where the `saleEndpoint:` key is `background`, `slaughtercattle` or `fatcattle`.  It can be set to 0 for `slaughtercattle and `fatcattle`
 
 ## Number of days on feed
 The `daysOnFeed:(value)` key:value pair specifies the typical number of days on feed the calves will be fed. his key is used only in indexes where the `saleEndpoint:` key is `slaughtercattle` or `fatcattle`.  For those two types of indexes it must be specified.
