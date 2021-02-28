@@ -90,5 +90,21 @@ The optional "Program" key in the first field indicates a premium for any cattle
 ## Proportion of calves in a special program
 The `proportionInProgram:(value)` key:value pair specifies what proportion of the operation's calves typically (historically) qualify for a special program (e.g., CHB, CAB, etc.).  This value ranges from 0 to 1.  If no program is considered in the pricing set this value to zero.
 
-LEFT OFF HERE...
+# Feedlot feed cost
+The `feedlotFeedCost:(value)` key:value pair specifies the average cost of feed in $ per pound of dry matter.  This key is used only in indexes where the `saleEndpoint:` key is `slaughtercattle` or `fatcattle`.  For those two types of indexes it must be specified.
+
+# Number of days backgrounded
+The `backgroundDays:(value)` key:value specifies the number of days the calves will be backgrounded.  This key:value pair must be specified for indexes where the `saleEndpoint:` key is `backgroundedcattle`, `slaughtercattle` or `fatcattle`.  It can be set to 0 for `slaughtercattle and `fatcattle`
+
+# Number of days on feed
+The `daysOnFeed:(value)` key:value pair specifies the typical number of days on feed the calves will be fed. his key is used only in indexes where the `saleEndpoint:` key is `slaughtercattle` or `fatcattle`.  For those two types of indexes it must be specified.
+
+# Pasture AUM cost for the cow-calf operation
+The `aumCost:[(list)]` key specifies the cost for one animal unit month.  An AUM is the expected carrying cost for a 1000lb dry cow for the month.  There must be 12 values, one for each month with the first value for the month of January.
+
+# Monthly backgrounding cost
+The `backgroundAumCost:[(list)] is the monthly cost for a backgrounded animal that weights 1000lbs.  There are 12 values with the first value for January.
+
+
+
 
