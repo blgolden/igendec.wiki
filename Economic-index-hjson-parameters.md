@@ -15,7 +15,7 @@ Indexes can be built for four different calf sale endpoints that are used by com
 ## Terminal versus generate replacements
 The `indexTerminal:(boolean)` key:value pair specifies if the index is a "terminal" index for each of the sale endpoints specified by the `saleEndpoint:(value)` key:value pair. If set as,
 ```terminalIndex:true```
-then all calves are sold, no heifer calves are retained to replace cull cows.  Also, no burn in of the simulation is performed so the distribution of cow ages is controlled entirely by the `ageDist:[list]` key in the [master hjson file](Master-hjson-file-parameters)
+then all calves are sold, no heifer calves are retained to replace cull cows.  Also, no burn in of the simulation is performed so the distribution of cow ages is controlled entirely by the `ageDist:[list]` key in the [master hjson file](Master-hjson-file-parameters#ageDist)
 
 
 
