@@ -16,7 +16,8 @@ A complete web based installation of iGenDec requires three separate components 
 iGenDec is entirely written in the [Go programming language](https://golang.org/). Installation instructions for iGenDec [can be found here](Installation). The iGenDec system has been tested only on Linux, but should work on OS X or Windows.
 
 ## Using the web interface
-bla bla bla...
+The web interface substantially simplifies the process of building an index.  However, constructing an economically optimal selection index requires some technical training to avoid simple mistakes. Therefore, the web interface assumes that the user will be a trained facilitator.
+Matt Spangler is responsible for the facilitator training materials.  The reader is encouraged to contact Dr. Spangler for more information on operation of the web interface.  Information for launching the web interface [can be found here](iGenDec-web-interface). 
 
 ## Command line iGenDec
 The original intent of iGenDec was to provide a web interface to trained facilitators for the construction of selection indexes for beef cattle.  Because the construction of selection indexes is a complex topic, it is not reasonable to expect a sensible selection index would result from a user who lacks training in the art.  However, the web interface makes only some tunable parameters for the underlying simulation model available for the user to make changes. More experienced users may want to run iGenDec from the command line in a terminal emulator. Instructions for running iGenDec from the command line [can be found here](Running_from_command_line). This section also has a link to a discusssion of the [hjson files with tunable parameters](Parameters).
