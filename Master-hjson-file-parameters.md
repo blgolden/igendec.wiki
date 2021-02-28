@@ -1,5 +1,6 @@
 This article describes the parameters in the file passed to the iGenDec model with the `-genParm=(filename.hjson)` argument.  The order of these parameters in the file is not critical.  They can appear in any order within the hjson file. An example of this file can be found in the location where the igendec program was [installed](Installation) - e.g. `less ~/go/igendec/defaultMaster.hjson`.
 
+#### TOC:
 <!--ToC-->
 * [burnin](#burnin)
 * [planningHorizon](#planninghorizon)
