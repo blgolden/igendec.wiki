@@ -11,7 +11,16 @@ The `iGenDec` model is parameterized using two different [human readable json (h
 The general model parameters hjson file is specified using the -genParm=<filename.hjson> argument to the iGenDec model call.  The iGenDec web interface does not allow the user to access this file and make changes to it.  It is possible for the technical user to manipulate the values of this file by editing it from the Linux shell command line and executing iGenDec from the command line.  The parameters are explained in the [[Master hjson file parameters]] article.
 
 ### Economic index parameters
-iGenDec's primary use is for producing marginal economic values useful for a selection index.
+iGenDec's primary use is for producing marginal economic values useful for a selection index.  These marginal economic values are estimated by performing repeated runs of the simulation model for each component in a selection index.  At each component, the genetic merit of the bulls used are bumped by one unit.  The MEV are then computed by taking the average of multiple runs at each bump and subtracting it from the average of multiple runs with no bump.  This difference is then multiplied by 2.0 to make them applicable to EPDs of potential breeding stock (i.e., bulls, semen, heifers, and embryos).  iGendec supports four different potential sale endpoints of the resulting progeny:
+* weaning
+* back grounders
+* fed cattle
+* one the rail grade and yield grid with an optional program premium (e.g., CHB, CAB, etc.)
+
+Additionally, each endpoint can be analyzed with either a "terminal" index (all calves are sold, no replacement females are kept), or where females are kept as replacements for cull cows.
+
+The parameters for these indexes are explained in the [economic index hjson parameter file](Economic-index-parameter-file) which is the value given to the `-indexParm (filename.hjson)` argument.
+
 
 ### Command Line Execution
 <div name="command"></div>
