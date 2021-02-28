@@ -1,4 +1,4 @@
-Parameters for an economic index are configured in a separate hjson file from the parameters found in the [master hjson parameter file](Master-hjson-file-parameters).  This is because each type of index has parameters that are unique to that index, whereas the master parameters are used in every index.  The index parameter file is passed as to iGenDec using the `-indexParm=(hjson file name)` argument.  Examples of these hjson files can be found in the location where the iGenDec web interface was cloned into - e.g., 
+Parameters for an economic index are configured in a separate hjson file from the parameters found in the [master hjson parameter file](Master-hjson-file-parameters).  This is because each type of index has parameters that are unique to that index, whereas the master parameters are used in every index.  The index parameter file is passed to iGenDec using the `-indexParm=(hjson file name)` argument.  Examples of these hjson files can be found in the location where the iGenDec web interface was cloned into - e.g., 
 
 ```ls $GOPATH/igendec/defaultEco*.```
 
