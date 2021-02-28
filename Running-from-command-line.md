@@ -19,7 +19,7 @@ iGenDec's primary use is for producing marginal economic values useful for a sel
 
 Additionally, each endpoint can be analyzed with either a "terminal" index (all calves are sold, no replacement females are kept), or where females are kept as replacements for cull cows.
 
-The parameters for these indexes are explained in the [economic index hjson parameter file](Economic-index-parameter-file) which is the value given to the `-indexParm (filename.hjson)` argument.
+The parameters for these indexes are explained in the [economic index hjson parameter file](Economic-index-hjson-parameters) which is the value given to the `-indexParm (filename.hjson)` argument.
 
 
 ### Command Line Execution
