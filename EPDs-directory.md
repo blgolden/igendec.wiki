@@ -53,6 +53,8 @@ When a field corresponds to an EPD recognized by iGenDec then the `name:(string)
 
 These entries can be in any order and do not have to correspond to the order in the csv file.
 
+One field should use the iGenDec keyword if 'ID' and have `select:true` to indicate this field is the primary animal identification.
+
 # README
 This file should contain a short description of the data set.  Also, it should include any contact information of the supplier of the data. 
 In the above example the `select:(bool)` key:value pairs indicate if the field should be displayed in the output by default.
