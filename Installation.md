@@ -27,7 +27,7 @@ First, make an executable image of the iGenDec model by running,
 ```
 go build
 ```
-This will build the iGenDec executable.  You should then move this to someplace in your $PATH variable.  For example if you on on linux and have a bin directory in your home directory that appears in your $PATH you should,
+This will build the iGenDec executable.  You should then move this to someplace in your $PATH variable.  For example if you are on on linux and have a bin directory in your home directory that appears in your $PATH you should,
 ```
 mv iGenDec ~/bin
 ```
