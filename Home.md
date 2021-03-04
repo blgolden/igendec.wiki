@@ -6,7 +6,7 @@ A complete web based installation of iGenDec requires three separate components 
 
 ## Installation
 
-iGenDec is entirely written in the [Go programming language](https://golang.org/). Installation instructions for iGenDec [can be found here](Installation). The iGenDec system has been tested only on Linux, but should work on OS X or Windows.
+iGenDec is written in the [Go programming language](https://golang.org/). Installation instructions for iGenDec [can be found here](Installation). The iGenDec system has been tested only on Linux, but should work on OS X or Windows.
 
 ## Using the web interface
 The web interface substantially simplifies the process of building an index.  However, constructing an economically optimal selection index requires some technical training to avoid simple mistakes. Therefore, the web interface assumes that the user will be a trained facilitator.
