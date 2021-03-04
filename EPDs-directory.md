@@ -1,4 +1,4 @@
-The directory path pointed to by the web.go's `-d, --bull-database` argument should contain a directories, each one containing files that describe and hold a list of animals (bulls or females) that indexes can be created for and downloaded as csv files.  Each directory should be named something meaningful about the source of the data set. For example, if the directory contains bulls from, say, the University of Nebraska's 2020 Simmental bull sale, then a sensible name might be `UNLASA2020Bulls`.
+The directory path pointed to by the web.go's `-d, --bull-database` argument may contain many directories, each one containing files that describe and hold a list of animals (bulls or females) that indexes can be created for and downloaded as csv files.  Each directory should be named something meaningful about the source of the data set. For example, if the directory contains bulls from, say, the University of Nebraska's 2020 Simmental bull sale, then a sensible name might be `UNLASA2020Bulls`.
 
 Each directory must contain three files to describe it's data set, a csv, `README`, and `comp.fn.pairs.hjson`.
 
