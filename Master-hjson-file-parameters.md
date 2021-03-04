@@ -10,7 +10,7 @@ This article describes the parameters in the file passed to the iGenDec model wi
 * [BreedEffects](#breedeffects)
 * [Heterosis](#heterosis)
   * [HeterosisCodes:](#heterosiscodes)
-* [HeterosisValues](#heterosisvalues)
+  * [HeterosisValues](#heterosisvalues)
 * [Breed by sex by AOD by trait values](#breed-by-sex-by-aod-by-trait-values)
 * [ageDist](#agedist)
 * [Warming-up the simulation](#warming-up-the-simulation)
