@@ -217,7 +217,7 @@ Any string designation will do.  By convention let's use B, C, A, and Z.  Breeds
 
 </pre>
 
-## HeterosisValues
+### HeterosisValues
 The codes on the 1st line must be the codes from HeterosisCodes:. They must be separated by an "x" to designate the cross of breed by other breed type.
 
 From row 2 on, the 1st field must be the trait component name in the same order as the Components: key.  The 2nd field is "D" for additive direct effect or "M" for maternal additive effect.
