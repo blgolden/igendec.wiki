@@ -21,7 +21,7 @@ Once the clone is finished,
 ```
 cd iGenDecModel/iGenDec
 ```
-This is where the source code for the simulation model resides along with a few example hjsons that can be used for testing.
+This is where the source code for the simulation model resides.
 
 First, make an executable image of the iGenDec model by running,
 ```
