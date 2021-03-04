@@ -13,7 +13,7 @@ This will start a locally running instance of iGenDec that can be accessed by po
 Be sure to use something like `nohup` or `screen` to keep the run persistent when you close the terminal window.
 
 # web.go command line parameters
-The following are parameters that can be passed from the command line to start the web igendec web interface program, `web.go`.
+The following are parameters that can be passed from the command line to start the igendec web interface program, `web.go`.
 
 ## -a, --addr="localhost"        
 Address to listen on.
