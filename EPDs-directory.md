@@ -3,14 +3,14 @@ The directory path pointed to by the web.go's `-d, --bull-database` argument may
 Each directory must contain three files to describe it's data set, a csv, `README`, and `comp.fn.pairs.hjson`.
 
 # Csv file of animals
-This file is a comma separated list of animal information where each row contains data for one unique animal and the fields are data values, including the corresponding animal's EPDs.  It must of a field (usually first) that is a unique animal identification field.  Other data such as name, sire name, sex, etc. can be included.  But to be meaningful, fields with EPDs sufficient to build a sensible index must be included. 
+This file is a comma separated list of animal information where each row contains data for one unique animal and the fields are data values, including the corresponding animal's EPDs.  It must include a field (usually first) that is a unique animal identification field.  Other data such as name, sire name, sex, etc. can be included.  But to be meaningful, fields with EPDs sufficient to build a sensible index must be included. 
 
 The first row of the file must be a comma separated header record naming each field.  These field names should be easily interpretable by a user. The fields cannot contain white spaces or special escape characters.
 
 This file can have any valid unix name but must end with the `.csv` suffix.
 
 # comp_fn_pairs.hjson
-This file contains [hjson](https://hjson.github.io/) that associates the fields in the csv file to the EPDs used in the index created by iGenDec.  In addition, it contains information on the other fields in the csv. For example,
+This file contains the [hjson](https://hjson.github.io/) that associates the fields in the csv file to the EPDs used in the index created by iGenDec.  In addition, it contains information on the other fields in the csv. For example,
 
 <pre>
 [
@@ -49,12 +49,13 @@ This file contains [hjson](https://hjson.github.io/) that associates the fields 
 ]
 
 </pre>
-When a field corresponds to an EPD recognized by iGenDec then the `name:(string)` key :value pair must be in double quotes and correspond to a [valid iGenDec genetic component keyword.](Master-hjson-file-parameters#components). In the above example, yearling weight EPD is named 'Y_Wt_Epd' in the header of the csv file, and the 'name:"YW,D" key:value pair indicates that field is the yearling weight EPD to iGenDec. 
+When a field corresponds to an EPD recognized by iGenDec then the `name:(string)` key:value pair must be in double quotes and correspond to a [valid iGenDec genetic component keyword.](Master-hjson-file-parameters#components) In the above example, yearling weight EPD is named 'Y_Wt_Epd' in the header of the csv file, and the 'name:"YW,D" key:value pair indicates that field is the yearling weight EPD to iGenDec. 
 
 These entries can be in any order and do not have to correspond to the order in the csv file.
 
-One field should use the iGenDec keyword if 'ID' and have `select:true` to indicate this field is the primary animal identification.
+In the above example the `select:(bool)` key:value pairs indicate if the field should be displayed in the output by default.
+
+One field should use the iGenDec keyword of 'ID' and have `select:true` to indicate this field is the primary animal identification. For an example, see the 'Tattoo' field in the above.
 
 # README
 This file should contain a short description of the data set.  Also, it should include any contact information of the supplier of the data. 
-In the above example the `select:(bool)` key:value pairs indicate if the field should be displayed in the output by default.
