@@ -1,6 +1,6 @@
 The directory path pointed to by the web.go's `-d, --bull-database` argument may contain many directories, each one containing files that describe and hold a list of animals (bulls or females) that indexes can be created for and downloaded as csv files.  Each directory should be named something meaningful about the source of the data set. For example, if the directory contains bulls from, say, the University of Nebraska's 2020 Simmental bull sale, then a sensible name might be `UNLASA2020Bulls`.
 
-Each directory must contain three files to describe it's data set, a csv, `README`, and `comp.fn.pairs.hjson`.
+Each directory must contain three files to describe its data set, a csv, `README`, and `comp.fn.pairs.hjson`.
 
 # Csv file of animals
 This file is a comma separated list of animal information where each row contains data for one unique animal and the fields are data values, including the corresponding animal's EPDs.  It must include a field (usually first) that is a unique animal identification field.  Other data such as name, sire name, sex, etc. can be included.  But to be meaningful, fields with EPDs sufficient to build a sensible index must be included. 
