@@ -23,13 +23,13 @@ This article describes the parameters in the file passed to the iGenDec model wi
 * [BullBatteryBreedComposition](#bullbatterybreedcomposition)
 * [Debug Files](#debug-files)
   * [cowAgeFileName](#cowagefilename)
-* [recordsdump](#recordsdump)
-* [breedingrecordsdump](#breedingrecordsdump)
-* [phenotypeFile](#phenotypefile)
-* [stayPhenotypeFile](#stayphenotypefile)
-* [HPPhenotypeFile](#hpphenotypefile)
-* [CDPhenotypeFile](#cdphenotypefile)
-* [CarcassPhenotypeFile](#carcassphenotypefile)
+  * [recordsdump](#recordsdump)
+  * [breedingrecordsdump](#breedingrecordsdump)
+  * [phenotypeFile](#phenotypefile)
+  * [stayPhenotypeFile](#stayphenotypefile)
+  * [HPPhenotypeFile](#hpphenotypefile)
+  * [CDPhenotypeFile](#cdphenotypefile)
+  * [CarcassPhenotypeFile](#carcassphenotypefile)
  
 <!--/ToC-->
 
@@ -478,41 +478,41 @@ The following are used to debug the simulation.  Most users will not need to acc
         cowagefilename: CowAgeDist
 </pre>
 
-## recordsdump
+### recordsdump
 <pre>
         // Optional - will write all animal records if exists
         recordsdump: Records
 </pre>
 
-## breedingrecordsdump
+### breedingrecordsdump
 <pre>
         // Optional - write all the breeding records to this file if exits
         breedingrecordsdump: BreedingRecords
 </pre>
 
-## phenotypeFile
+### phenotypeFile
 <pre>
         // Optional - write the components of a phenotype out to a file
         //phenotypeFile: [
         //      phenotypefile, WW
         //]
 </pre>
-## stayPhenotypeFile
+### stayPhenotypeFile
 <pre>
         // Optional - write the components of a stay phenotype for debugging
         //stayPhenotypeFile: stayPhenotype
 </pre>
-## HPPhenotypeFile
+### HPPhenotypeFile
 <pre>
         // Optional - write the components of a heifer pregnancy phenotype for debugging
         //HPPhenotypeFile: hpPhenotype
 </pre>
-## CDPhenotypeFile
+### CDPhenotypeFile
 <pre>
         // Optional - write the components of a heifer calving difficulty phenotype for debugging
         //CDPhenotypeFile: cdPhenotype
 </pre>
-## CarcassPhenotypeFile
+### CarcassPhenotypeFile
 This is only available if the indexType in `-indexParm` is "slaughtercattle"
 <pre>
 	// Optional - write out each animals carcass data
