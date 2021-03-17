@@ -26,13 +26,17 @@ The parameters for these indexes are explained in the [economic index hjson para
 <div name="command"></div>
 The command line iGenDec model accepts the following parameters:
 
-* -genParm=[hjson marameterization file]
-* -outputMode='verbose' (default) or 'model'
-* -seed=[int64 value]
-* -bump [string,string,float]
+* -genParm=[hjson parameter file] (required)
+* -indexParm=[hjson parameter file] (required)
+* -outputMode='verbose' (default) or 'model' (optional)
+* -seed=[int64 value] (optional)
+* -bump [string,string,float] (optional)
 
 #### genParm
 Points to the [hjson file that contains the configuration parameters](Master-hjson-file-parameters) for the run. 
+
+#### indexParm 
+Points to the [hjson file that contains the parameters for the selection index being constructed](economic-index-hjson-parameters)
 
 #### outputMode
 Controls how the output from an execution is displayed.  For debugging and testing the default 'verbose' mode provides human-readable real time output. 
