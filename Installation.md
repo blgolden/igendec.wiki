@@ -27,7 +27,7 @@ First, make an executable image of the iGenDec model by running,
 ```
 go build
 ```
-This will build the iGenDec executable.  You should then move this to someplace in your $PATH variable.  For example if you are on on linux and have a bin directory in your home directory that appears in your $PATH you should,
+This will build the iGenDec executable.  You should then move this to someplace in your $PATH variable.  For example if you are on linux and have a bin directory in your home directory that appears in your $PATH you should,
 ```
 mv iGenDec ~/bin
 ```
@@ -60,11 +60,11 @@ Usage of ./iGenDec:
 ## Starter program
 The starter program is used to run the model multiple times with different random number seed values and bumping the breeding value of bulls for the traits in an index by 1 unit one trait at a time.  It then aggregates the results for the repeated runs and calculates the marginal economic values (MEV).
 
-The starter program's source code was installed with the clone of the iGenDecModel repository.  First change to the start programs source tree,
+The starter program's source code was installed with the clone of the iGenDecModel repository.  First change to the starter program's source tree,
 ```
 cd $GOPATH/iGenDecModel/starter
 ```
-Then build the start program's executable image,
+Then build the starter program's executable image,
 ```
 go build
 ```
