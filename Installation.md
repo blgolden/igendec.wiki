@@ -73,6 +73,30 @@ Then move the executable image to a place in your $PATH, preferably the same loc
 mv starter ~/bin
 ```
 
+The parameters for starter program's parameters are:
+```
+$ starter
+
+Usage of ./starter:
+  -genParm string
+        The iGenDec parameter file (required)
+  -indexParm string
+        The index setup hjson file (optional)
+  -outputMode string
+        'verbose' or 'table' or 'web' (default "verbose")
+  -seed int
+        Random number generator seed (int64) (default 1234)
+  -user string
+        user=[Username] (default "admin")
+  -nSamples int
+        Number of samples per bump (default 100)
+  -outputFile string
+        Optional hjson file of MEV
+  -version
+        Print the version number and exit
+  -database-path string
+    Path to the top level directory where the EPD data are stored
+```
 ## Web interface 
 Running iGenDec from the command line provides access to many more parameters then the web interface.  However, the web interface is very easy to use.  Only experts in animal breeding should consider running iGenDec from the command line.  To install the web interface change to your $GOPATH,
 ```
