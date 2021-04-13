@@ -48,7 +48,7 @@ Number of years to actually run the simulation and calculate the net returns to 
 </pre>
 
 ## Traits
-List of traits simulated.  Must be in the same order as the [[#residual | residual variances]].
+List of traits simulated.  Must be in the same order as the residual variances.
 <pre>
         // Trait list, and phenotypic mean
         // The parameters are Trait name, mean of initial cow herd
