@@ -413,8 +413,9 @@ CD,0,730
 </pre>
 
 ## herds
-NOT CURRENTLY IMPLEMENTED
-The number of herds to simulate.  For example, there may be 2, a fall calving and a spring calving herd of cows. In the example the Fall herd is commented out so only a Spring herd will be generated.
+Multiple herds is not currently implemented.  Only one herd can be defined.
+
+
 <pre>
         // The number of herds is determined by the length of this array
         // Fields are:
