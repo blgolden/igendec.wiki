@@ -73,7 +73,7 @@ Then move the executable image to a place in your $PATH, preferably the same loc
 mv starter ~/bin
 ```
 
-The parameters for starter program's parameters are:
+The parameters for starter program are:
 ```
 $ starter
 
