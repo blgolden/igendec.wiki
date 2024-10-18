@@ -1,3 +1,8 @@
+# THIS IS A VERY OLD AND STALE VERSION OF iGENDEC
+<b>This version is not maintained and contains potential security flaws because of the use of old versions of libraries. Users are strongly discouraged from using this implementation.
+
+The Beef Improvement Federation offers a modern and well-maintained version.  It includes enhanced features and also a Beef-on-Dairy implementation.  Users can access it at http://igendec.beefimprovement.org</b>
+
 # iGenDec
 
 iGenDec is web based software that calculates the marginal economic values (MEV) of a selection index suitable for making breeding stock purchase decisions in North American commercial beef cattle production systems. It uses a simulation model to estimate the second derivatives of the profit function (MEV) for a specific production situation. The user, supported by a trained facilitator, provides parameters that reflect a commercial cattle operation. iGenDec then provides a selection index that can be used to value alternative bull, semen, heifer or embryo purchases.
